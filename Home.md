@@ -1,5 +1,5 @@
 # Welcome to the wikiimages "wiki"!
-This hosts images used in Wiki's, like this one. It was originally private, but images wouldn't show up when logged out so I had no choice but to make it public.
+This hosts images used in Wikis, like this one. It was originally private, but images wouldn't show up when logged out so I had no choice but to make it public.
 
 # List of current Wikis
 Here's a list of currently available wikis:
