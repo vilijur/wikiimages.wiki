@@ -13,7 +13,7 @@ Here's a list of wikis that are currently nonexistent but are planned:
 # List of Nonexistent Wikis
 Here's a list of wikis that straight up do not exist:
 * Mario Kart 7 but poorly translated wiki
-* Mario Kart 8 (Wii U) but porrly translated wiki
+* Mario Kart 8 (Wii U) but poorly translated wiki
 * Windows but poorly translated wiki (this one will never exist)
 * Nintendo 3DS but poorly translated wiki (neat idea i had, might brick 3DSs if I'm not careful)
 * I'm just adding whatever and putting `but poorly translated wiki` next to it but poorly translated wiki
